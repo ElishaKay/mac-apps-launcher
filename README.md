@@ -8,6 +8,10 @@ A Model Context Protocol (MCP) server for launching and managing macOS applicati
 - Launch applications by name
 - Open files with specific applications
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/joshuarileydev-mac-apps-launcher-mcp-server).
+
 ## Installation
 Add the following to your Claude Config JSON file
 ```
